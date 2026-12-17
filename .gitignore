@@ -1,0 +1,27 @@
+# JavaScript dependencies and build output
+node_modules/
+dist/
+
+# Python environments, bytecode, and local configuration
+backend/.venv/
+backend/.env
+**/__pycache__/
+*.py[cod]
+
+# Local research data and embedded vector-store state
+*.db
+*.sqlite
+backend/qdrant_storage/
+
+# Generated evaluation runs and service logs
+eval-results/
+eval-results-expanded-*/
+eval-score-results/
+eval-auto-score-results/
+eval-service-logs/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

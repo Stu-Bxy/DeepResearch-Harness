@@ -1,0 +1,22 @@
+{
+  "source_run_id": "20261216-142740-306393-844c9a76",
+  "rubric_version": 1,
+  "weights": {
+    "planning": 20,
+    "search": 25,
+    "evidence": 35,
+    "recovery": 20
+  },
+  "questions": {
+    "climate-001": {"planning": 4, "search": null, "evidence": null, "recovery": null, "notes": "研究计划已生成，五个子问题覆盖法规范围、风险义务、透明度、实施时间线和差异影响；随后 SSE 连接断开，未进入可评分的搜索、报告或恢复阶段。"},
+    "energy-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"},
+    "health-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"},
+    "labor-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"},
+    "chip-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"},
+    "education-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"},
+    "urban-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"},
+    "water-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"},
+    "workforce-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"},
+    "solar-001": {"planning": null, "search": null, "evidence": null, "recovery": null, "notes": "服务连接被拒绝，任务未创建。"}
+  }
+}

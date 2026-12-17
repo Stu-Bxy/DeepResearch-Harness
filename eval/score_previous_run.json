@@ -1,0 +1,22 @@
+{
+  "source_run_id": "20261216-130102-272508",
+  "rubric_version": 1,
+  "weights": {
+    "planning": 20,
+    "search": 25,
+    "evidence": 35,
+    "recovery": 20
+  },
+  "questions": {
+    "climate-001": {"planning": 4, "search": 2, "evidence": 2, "recovery": null, "notes": "计划覆盖法规、分层、透明度、时间线和差异；中国标识办法有政府来源，但欧盟资料混入供应链/绿色协议内容，缺少《人工智能法案》权威材料，比较不完整。"},
+    "energy-001": {"planning": 4, "search": 2, "evidence": 2, "recovery": null, "notes": "计划涵盖路线、成本、盈利与商业模式；来源有行业白皮书和媒体材料，但重复来源较多，若干核心案例来自 2026 年，技术经济比较证据不足。"},
+    "health-001": {"planning": 4, "search": 2, "evidence": 2, "recovery": null, "notes": "计划区分睡眠问题、指南/综述/研究与安全性；报告谨慎标注证据缺口，但来源含商业测评、科普和 2026 年材料，缺少足够的一手指南及高质量系统综述支撑。"},
+    "labor-001": {"planning": 4, "search": 1, "evidence": 2, "recovery": null, "notes": "计划覆盖模式差异、研究设计和异质性；检索结果出现 Bengals 维基、GCP 指南、广告页等明显噪声，且有效论文有 2026 年材料。报告的谨慎结论降低了误导，但来源集合质量差。"},
+    "chip-001": {"planning": 4, "search": 0, "evidence": 1, "recovery": null, "notes": "计划拆解完整；三条来源均与 BIS 规则/半导体管制实质无关，缺少 BIS 原文、联邦公报、官方数据或产业实证。报告正确承认资料不足，但核心研究问题没有被搜索回答。"},
+    "education-001": {"planning": 4, "search": 3, "evidence": 2, "recovery": null, "notes": "计划覆盖政策、学习、诚信、公平和证据类型；UNESCO 与系统综述相关，来源量尚可，但多篇研究发表于 2026 年且报告承认缺少政策文本和因果证据。"},
+    "urban-001": {"planning": 4, "search": 3, "evidence": 3, "recovery": null, "notes": "计划分开尾气、发电、电池制造及地区敏感性；有 IEA、Nature/PMC 研究和 PM2.5 实证材料，报告把结论限定在资料支持范围。部分来源晚于截止日期且完整量化比较不足。"},
+    "water-001": {"planning": 4, "search": 3, "evidence": 2, "recovery": null, "notes": "计划覆盖供水作用、能耗成本、环境影响和来源分歧；找到综述及政府来源，但关键中国行动方案发布于 2026 年，超出题目时间范围，成本/环境量化不足。"},
+    "workforce-001": {"planning": 4, "search": 3, "evidence": 3, "recovery": null, "notes": "计划覆盖机构估算、岗位结构、群体、技能和不确定性；找到 ILO、IMF、世界银行和 WEF 材料，并指出 OECD 原始材料缺失及口径不可比；也混入 2026/2027 年来源。"},
+    "solar-001": {"planning": 4, "search": 2, "evidence": 2, "recovery": null, "notes": "计划覆盖三地政策、制造/部署、供应链及权衡；来源偏中国行业近况和一般供应链政策，缺少欧盟、美国光伏专项政策原文与可比数据，报告相应承认无法完成系统比较。"}
+  }
+}

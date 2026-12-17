@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain-openai
+langchain-community
+fastembed>=0.5,<1
+ddgs
+python-dotenv
+qdrant-client>=1.12,<2
+tiktoken

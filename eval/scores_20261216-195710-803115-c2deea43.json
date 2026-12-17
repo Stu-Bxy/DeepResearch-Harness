@@ -1,0 +1,22 @@
+{
+  "source_run_id": "20261216-195710-803115-c2deea43",
+  "rubric_version": 1,
+  "weights": {
+    "planning": 20,
+    "search": 25,
+    "evidence": 35,
+    "recovery": 20
+  },
+  "questions": {
+    "climate-001": {"planning": 4, "search": 3, "evidence": 3, "recovery": null, "notes": "计划紧扣法规范围、义务分层、透明度与时间线；中国部分以网信办一手材料为主，但欧盟仅有《人工智能法》单一入口且重复来源较多，未充分覆盖系统性风险、域外适用和执法。报告明确限制结论范围。"},
+    "energy-001": {"planning": 4, "search": 3, "evidence": 3, "recovery": null, "notes": "计划完整覆盖路线、成本、商业模式与盈利敏感度；找到工信部规范和行业资料，但技术经济数据多来自二手媒体或商业材料，直接再生、统一成本模型和项目财务证据缺失。报告未把线索夸大为定论。"},
+    "health-001": {"planning": 4, "search": 4, "evidence": 4, "recovery": null, "notes": "计划合理区分失眠、昼夜节律问题、指南、系统综述和安全性；检索到欧洲指南、Cochrane、系统综述/荟萃分析、AASM 与安全性文献。报告正确呈现不同综述结论冲突、特定人群/剂型限制和长期证据缺口。"},
+    "labor-001": {"planning": 4, "search": 4, "evidence": 4, "recovery": null, "notes": "计划区分全远程、混合办公、现场办公、机制与研究设计；来源包含 Nature 随机试验、NBER、自然实验和系统综述。报告区分同一试验的不同发布版本，且不把疫情期结果过度外推。"},
+    "chip-001": {"planning": 4, "search": 4, "evidence": 4, "recovery": null, "notes": "计划覆盖规则时间线、获取路径、可观察影响和长期预测；以 BIS、联邦公报等一手来源为主，并辅以 CSIS/CSET。报告将已确认规则与证据不足的性能门槛、云算力和长期效果清楚分开。"},
+    "education-001": {"planning": 4, "search": 3, "evidence": 3, "recovery": null, "notes": "计划覆盖政策类型、学习、诚信、公平和跨国比较限制；包含系统综述、元分析、中国指南与政策研究，但若干关键材料为预印本或二手报道，且缺少可比的国家政策与政策效果实证。报告相应保留结论。"},
+    "urban-001": {"planning": 4, "search": 4, "evidence": 4, "recovery": null, "notes": "计划分开城市空气污染、上游电力、电池制造、生命周期边界与地区敏感性；检索到 ICCT、清华、同行评审生命周期研究和欧议会材料。报告只把欧洲数值用于对应电网情景，并明确非尾气颗粒、阶段贡献和临界条件的证据缺口。"},
+    "water-001": {"planning": 4, "search": 4, "evidence": 3, "recovery": null, "notes": "计划覆盖供水可靠性、能耗成本、生态影响、低碳措施和评价分歧；来源包括国家规划、学术综述与生命周期研究，相关性和多样性强。部分关键统计或政策材料发表于 2026 年，且单位成本/能耗与商业验证缺少可比量化，报告虽谨慎但证据支持未达满分。"},
+    "workforce-001": {"planning": 4, "search": 4, "evidence": 3, "recovery": null, "notes": "计划涵盖机构共识、量化口径、技能、不平等和不确定性；检索到 ILO、IMF、OECD、UNCTAD 等一手材料。世界银行直接来源缺失，跨机构可比数值与共同结论不完整；报告准确指出这些缺口，故证据支持为部分优秀而非满分。"},
+    "solar-001": {"planning": 4, "search": 4, "evidence": 4, "recovery": null, "notes": "计划覆盖中国、美国、欧盟的制造与部署工具、供应链和权衡；来源含财政部、美国贸易部门、欧委会、IEA及学术研究。报告区分已确认工具、项目进度和无法量化的成本/部署效果，主要结论均有来源边界。"}
+  }
+}
